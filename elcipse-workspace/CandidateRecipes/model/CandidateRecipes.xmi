@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<candidateRecipes:CandidateRecipes xmlns:candidateRecipes="http://www.example.org/candidateRecipes" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.example.org/candidateRecipes platform:/resource/CandidateRecipes/model/candidateRecipes.ecore">
+  <recipes href="../../recipebook/model/RecipeBook.xmi#//@recipes.1" />
+  <recipes href="../../recipebook/model/RecipeBook.xmi#//@recipes.2" />
+  <recipes href="../../recipebook/model/RecipeBook.xmi#//@recipes.3" />
+  <recipes href="../../recipebook/model/RecipeBook.xmi#//@recipes.4" />
+</candidateRecipes:CandidateRecipes>
